@@ -13,17 +13,28 @@ from google import genai
 
 
 def ask_gemini(client, prompt_text):
-    """Call Gemini with automatic retries for temporary 503 high-demand spikes."""
-    for attempt in range(3):
-        try:
-            return client.models.generate_content(
-                model="gemini-3.8-flash", contents=prompt_text
-            ).text
-        except Exception as err:
-            if "503" in str(err) and attempt < 2:
-                time.sleep(2 * (attempt + 1))
-                continue
-            raise
+    """Try primary + fallback Gemini models if a model hits 503 high-demand or 404."""
+    models_to_try = [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-2.0-flash",
+    ]
+    last_error = None
+    for round_num in range(2):
+        for model_name in models_to_try:
+            try:
+                return client.models.generate_content(
+                    model=model_name, contents=prompt_text
+                ).text
+            except Exception as err:
+                last_error = err
+                msg = str(err)
+                if any(code in msg for code in ["503", "UNAVAILABLE", "404", "NOT_FOUND"]):
+                    continue
+                raise
+        time.sleep(2)
+    raise last_error
 
 
 # 1. Webpage Title & Top KPI Summary Cards
