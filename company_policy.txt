@@ -1,0 +1,19 @@
+ASKMYDATA AI — COMPANY SOP & ANALYTICS POLICY MANUAL (2026)
+
+1. Delivery & SLA Refund Policy:
+- Standard delivery SLA is 3 business days for Metro cities (Bengaluru, Mumbai, Delhi, Hyderabad, Pune).
+- If an order is delayed beyond the 3-day SLA due to logistics issues, the customer is automatically eligible for a ₹200 apology voucher.
+- Orders delayed more than 7 days must be flagged to the Regional Operations Lead for immediate refund review.
+
+2. Account Tier & VIP Escalation Policy:
+- Enterprise tier customers with total spend above ₹100,000 receive dedicated 24/7 priority support.
+- Gold tier customers with total spend above ₹40,000 qualify for free express shipping and quarterly account reviews.
+- Any Silver tier customer showing 0 orders in the last 60 days is classified as "Churn Risk" and receives a 15% win-back discount.
+
+3. Regional Revenue & Category Targets:
+- Bengaluru and Mumbai are Priority Tier-1 Growth Hubs; monthly revenue drops exceeding 10% in either city trigger an urgent Root Cause Analysis (RCA).
+- Electronics and Software SaaS are high-margin focus categories; Apparel returns exceeding 8% require supplier quality audit.
+
+4. Data Security & AI Governance Rule:
+- No PII (personal phone numbers, email addresses, or raw bank details) may be shared with external AI models.
+- Only read-only SQL queries (SELECT or WITH) are permitted in analytics tools; all destructive commands (DROP, DELETE, UPDATE, INSERT) are strictly blocked.

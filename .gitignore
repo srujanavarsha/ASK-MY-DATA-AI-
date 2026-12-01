@@ -1,0 +1,14 @@
+# Never upload secret keys or local environment files!
+.env
+*.env
+.streamlit/secrets.toml
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS & editor temporary files
+.DS_Store
+Thumbs.db
