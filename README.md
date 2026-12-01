@@ -21,7 +21,7 @@
 Plain-English Question (Streamlit UI)
         │
         ▼
-Gemini 2.5 Flash + C-R-I-S-P Prompt (Schema-Only — Zero PII!)
+Gemini 3.8 Flash + C-R-I-S-P Prompt (Schema-Only — Zero PII!)
         │
         ▼
 Read-Only Security Guardrail (Allows ONLY SELECT / WITH; blocks DROP/DELETE/UPDATE/INSERT/ALTER)
