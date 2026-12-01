@@ -2,7 +2,7 @@
 
 > **Turn plain-English business questions into safe SQL queries, interactive charts, and policy-backed executive summaries in seconds.**
 
-🔗 **Live App Link:** `[Paste your Streamlit Cloud URL here after deploying on share.streamlit.io]`  
+🔗 **Live App Link:** [https://askmydata-ai-srujana.streamlit.app](https://askmydata-ai-srujana.streamlit.app)  
 👩‍💻 **Author:** Srujanavarsha Deshnehere — Data & AI Analyst (`SQL | Python | Power BI | GenAI Analytics`)
 
 ---
