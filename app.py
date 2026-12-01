@@ -50,7 +50,7 @@ if user_question:
             st.stop()
 
         client = genai.Client(api_key=api_key)
-        ai_sql_query = client.models.generate_content(model="gemini-2.5-flash", contents=sql_prompt).text
+        ai_sql_query = client.models.generate_content(model="gemini-3.8-flash", contents=sql_prompt).text
         ai_sql_query = ai_sql_query.replace("```sql", "").replace("```", "").strip()
 
         # 5. Read-Only Security Guardrail: Allow ONLY SELECT or WITH (Block DROP, DELETE, UPDATE)
@@ -68,7 +68,7 @@ if user_question:
 
             # 7. RAG Policy Cross-Check & Executive Summary
             rag_prompt = f"Use ONLY this company SOP policy: {policy_text}. Summarize insights for: {result_df.head().to_string()}"
-            rag_summary = client.models.generate_content(model="gemini-2.5-flash", contents=rag_prompt).text
+            rag_summary = client.models.generate_content(model="gemini-3.8-flash", contents=rag_prompt).text
             st.write(rag_summary)
         else:
             st.error("Generated query is not a read-only SELECT/WITH statement. Please rephrase your question.")
