@@ -1,19 +1,22 @@
 ASKMYDATA AI — COMPANY SOP & ANALYTICS POLICY MANUAL (2026)
 
-1. Delivery & SLA Refund Policy:
+1. E-Commerce Delivery & Customer Policy:
 - Standard delivery SLA is 3 business days for Metro cities (Bengaluru, Mumbai, Delhi, Hyderabad, Pune).
-- If an order is delayed beyond the 3-day SLA due to logistics issues, the customer is automatically eligible for a ₹200 apology voucher.
-- Orders delayed more than 7 days must be flagged to the Regional Operations Lead for immediate refund review.
-
-2. Account Tier & VIP Escalation Policy:
+- Orders delayed beyond the 3-day SLA qualify for a ₹200 apology voucher; delays > 7 days escalate to Regional Ops Lead.
 - Enterprise tier customers with total spend above ₹100,000 receive dedicated 24/7 priority support.
-- Gold tier customers with total spend above ₹40,000 qualify for free express shipping and quarterly account reviews.
 - Any Silver tier customer showing 0 orders in the last 60 days is classified as "Churn Risk" and receives a 15% win-back discount.
+- Bengaluru and Mumbai are Priority Tier-1 Growth Hubs; monthly revenue drops > 10% trigger Root Cause Analysis (RCA).
 
-3. Regional Revenue & Category Targets:
-- Bengaluru and Mumbai are Priority Tier-1 Growth Hubs; monthly revenue drops exceeding 10% in either city trigger an urgent Root Cause Analysis (RCA).
-- Electronics and Software SaaS are high-margin focus categories; Apparel returns exceeding 8% require supplier quality audit.
+2. SaaS Subscriptions & Churn Policy:
+- Any SaaS account logging 5 or more support tickets is flagged as "High Churn Risk" and requires immediate Customer Success outreach.
+- Enterprise SaaS accounts generating >= ₹75,000 MRR receive a dedicated Technical Account Manager.
+- Starter/Pro churned accounts are eligible for a 20% annual-plan win-back offer.
+
+3. HR Employee Attrition & Retention Policy:
+- Departments with attrition rates above 25% or high Overtime + Attrition correlation require immediate workload rebalancing.
+- Employees working regular Overtime in Sales and Operations must receive quarterly wellness & retention check-ins.
+- Bengaluru and Mumbai hubs maintain salary benchmarking reviews every 6 months for Data Analytics and Engineering teams.
 
 4. Data Security & AI Governance Rule:
 - No PII (personal phone numbers, email addresses, or raw bank details) may be shared with external AI models.
-- Only read-only SQL queries (SELECT or WITH) are permitted in analytics tools; all destructive commands (DROP, DELETE, UPDATE, INSERT) are strictly blocked.
+- Only read-only SQL queries (SELECT or WITH) are permitted; destructive commands (DROP, DELETE, UPDATE, INSERT, ALTER) are strictly blocked.
